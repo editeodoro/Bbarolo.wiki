@@ -1,1 +1,1 @@
-Welcome to the Bbarolo wiki!
+Full documentation for BBarolo is available at [https://bbarolo.readthedocs.io](https://bbarolo.readthedocs.io)
