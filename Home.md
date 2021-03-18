@@ -1,1 +1,2 @@
-Welcome to the Bbarolo wiki!
+Visit this link for BBarolo's full documentation.
+
