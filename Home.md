@@ -1,2 +1,1 @@
-Visit this link for BBarolo's full documentation.
-
+Visit [this link](https://bbarolo.readthedocs.io) for BBarolo's full documentation.
